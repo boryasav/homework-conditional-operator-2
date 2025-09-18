@@ -36,16 +36,16 @@ public class Main {
 
         // Задача 4
         int deliveryDistance = 95;
-        int deliveryDays = 1;
-        if (deliveryDistance > 20) {
-            deliveryDays++;
-        }
-        if (deliveryDistance > 60) {
-            deliveryDays++;
-        }
         if (deliveryDistance > 100) {
             System.out.println("Доставки нет");
         } else {
+            int deliveryDays = 1;
+            if (deliveryDistance > 60) {
+                deliveryDays += 2;
+            }
+            else if (deliveryDistance > 20) {
+                deliveryDistance += 1;
+            }
             System.out.println("Потребуется дней: " + deliveryDays);
         }
 
